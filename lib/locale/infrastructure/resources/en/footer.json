@@ -1,0 +1,31 @@
+{
+  "description": "Guided preschool preparation for parents. Ready to learn. Ready for life.",
+  "groups": {
+    "producto": {
+      "title": "Product",
+      "links": {
+        "whyChipaal": "Why CHIPAAL",
+        "howItWorks": "How it works",
+        "skills": "Skills"
+      }
+    },
+    "ecosystem": {
+      "title": "Ecosystem",
+      "links": {
+        "amauta": "Amauta (6-18)",
+        "nahual": "Nahual (15+)",
+        "axentra": "Axentra Systems"
+      }
+    },
+    "family": {
+      "title": "Family",
+      "links": {
+        "earlyAccess": "Early access",
+        "parentResources": "Parent resources",
+        "contact": "Contact"
+      }
+    }
+  },
+  "copyright": "© {{year}} CHIPAAL · Axentra Systems",
+  "tagline": "Where intelligence becomes opportunity"
+}

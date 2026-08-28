@@ -1,0 +1,27 @@
+{
+  "label": "Value Proposition",
+  "title": "We don't replace the parent. We give them the map.",
+  "subtitle": "Five pillars that support every CHIPAAL activity.",
+  "pillars": {
+    "qualityTime": {
+      "title": "Quality Time",
+      "text": "Short, present moments that fit into your family's real routine."
+    },
+    "learningThroughPlay": {
+      "title": "Learning Through Play",
+      "text": "Every skill is practiced through play, with materials you already have at home."
+    },
+    "strengtheningInteraction": {
+      "title": "Interaction That Strengthens",
+      "text": "Ready-to-use phrases and questions to guide the moment and converse better."
+    },
+    "visibleProgress": {
+      "title": "Visible and Meaningful Progress",
+      "text": "Simple notes and weekly progress to celebrate small achievements."
+    },
+    "lessScreenTime": {
+      "title": "Less Screen Dependency",
+      "text": "The app guides the parent; learning happens off-screen."
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "eyebrow": "Habilidades del niño",
+  "title": "Siete habilidades que se construyen jugando",
+  "description": "Cada actividad trabaja una base concreta para la escuela y para la vida.",
+  "skills": {
+    "language": "Lenguaje y comunicación",
+    "attention": "Atención y concentración",
+    "social": "Turnos y juego social",
+    "emotional": "Regulación emocional",
+    "motor": "Motricidad fina",
+    "logic": "Pensamiento lógico",
+    "autonomy": "Autonomía y confianza"
+  }
+}

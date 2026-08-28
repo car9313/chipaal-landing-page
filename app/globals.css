@@ -1,0 +1,182 @@
+@import "tailwindcss" source(none);
+@source "../";
+@import "tw-animate-css";
+
+/*
+ * CHIPAAL Design System
+ *
+ * All colors use oklch format for better perceptual uniformity.
+ * Colors are prefixed with --chipaal- for semantic clarity.
+ *
+ * To use in Tailwind:
+ *   bg-chipaal-teal, text-chipaal-navy, border-chipaal-mustard, etc.
+ *
+ * To add a new semantic color:
+ * 1. Add the variable to :root
+ * 2. Register it in @theme inline as --color-chipaal-<name>: var(--chipaal-<name>)
+ */
+
+/* ============================================================
+   TAILWIND THEME MAPPING
+   Maps CSS custom properties to Tailwind utility classes
+   ============================================================ */
+
+@theme inline {
+  /* Fonts */
+  --font-display: "Baloo 2", system-ui, sans-serif;
+  --font-sans: "Nunito Sans", system-ui, sans-serif;
+
+  /* Border Radius */
+  --radius-sm: calc(var(--chipaal-radius) - 4px);
+  --radius-md: calc(var(--chipaal-radius) - 2px);
+  --radius-lg: var(--chipaal-radius);
+  --radius-xl: calc(var(--chipaal-radius) + 4px);
+  --radius-2xl: calc(var(--chipaal-radius) + 8px);
+  --radius-3xl: calc(var(--chipaal-radius) + 12px);
+  --radius-4xl: calc(var(--chipaal-radius) + 16px);
+
+  /* Brand Colors */
+  --color-chipaal-navy: var(--chipaal-navy);
+  --color-chipaal-teal: var(--chipaal-teal);
+  --color-chipaal-teal-soft: var(--chipaal-teal-soft);
+  --color-chipaal-mustard: var(--chipaal-mustard);
+  --color-chipaal-mustard-soft: var(--chipaal-mustard-soft);
+  --color-chipaal-coral: var(--chipaal-coral);
+  --color-chipaal-coral-soft: var(--chipaal-coral-soft);
+  --color-chipaal-mint: var(--chipaal-mint);
+  --color-chipaal-mint-soft: var(--chipaal-mint-soft);
+
+  /* Brand Colors - Short aliases (for component compatibility) */
+  --color-navy: var(--chipaal-navy);
+  --color-teal: var(--chipaal-teal);
+  --color-teal-soft: var(--chipaal-teal-soft);
+  --color-mustard: var(--chipaal-mustard);
+  --color-mustard-soft: var(--chipaal-mustard-soft);
+  --color-coral: var(--chipaal-coral);
+  --color-coral-soft: var(--chipaal-coral-soft);
+  --color-mint: var(--chipaal-mint);
+  --color-mint-soft: var(--chipaal-mint-soft);
+
+  /* Semantic Colors */
+  --color-background: var(--chipaal-background);
+  --color-foreground: var(--chipaal-foreground);
+  --color-card: var(--chipaal-card);
+  --color-card-foreground: var(--chipaal-card-foreground);
+  --color-popover: var(--chipaal-popover);
+  --color-popover-foreground: var(--chipaal-popover-foreground);
+  --color-primary: var(--chipaal-primary);
+  --color-primary-foreground: var(--chipaal-primary-foreground);
+  --color-secondary: var(--chipaal-secondary);
+  --color-secondary-foreground: var(--chipaal-secondary-foreground);
+  --color-muted: var(--chipaal-muted);
+  --color-muted-foreground: var(--chipaal-muted-foreground);
+  --color-accent: var(--chipaal-accent);
+  --color-accent-foreground: var(--chipaal-accent-foreground);
+  --color-destructive: var(--chipaal-destructive);
+  --color-destructive-foreground: var(--chipaal-destructive-foreground);
+  --color-border: var(--chipaal-border);
+  --color-input: var(--chipaal-input);
+  --color-ring: var(--chipaal-ring);
+  --color-ring-offset-background: var(--chipaal-background);
+
+  /* Shadows */
+  --shadow-soft: var(--chipaal-shadow-soft);
+  --shadow-lift: var(--chipaal-shadow-lift);
+}
+
+/* ============================================================
+   ROOT VARIABLES (Light Mode Only)
+   All colors MUST use oklch format.
+   ============================================================ */
+
+:root {
+  /* Border Radius */
+  --chipaal-radius: 1rem;
+
+  /* Brand Palette */
+  --chipaal-navy: oklch(0.2258 0.066 258.05);
+  --chipaal-teal: oklch(0.5773 0.0999 189.47);
+  --chipaal-teal-soft: oklch(0.96 0.025 189.47);
+  --chipaal-mustard: oklch(0.7102 0.1467 71.91);
+  --chipaal-mustard-soft: oklch(0.96 0.04 71.91);
+  --chipaal-coral: oklch(0.7197 0.1505 29.58);
+  --chipaal-coral-soft: oklch(0.96 0.035 29.58);
+  --chipaal-mint: oklch(0.7876 0.0849 175.37);
+  --chipaal-mint-soft: oklch(0.955 0.03 175.37);
+
+  /* Semantic Colors */
+  --chipaal-background: oklch(0.9842 0.0034 247.86);
+  --chipaal-foreground: oklch(0.2258 0.066 258.05);
+  --chipaal-card: oklch(1 0 0);
+  --chipaal-card-foreground: oklch(0.2258 0.066 258.05);
+  --chipaal-popover: oklch(1 0 0);
+  --chipaal-popover-foreground: oklch(0.2258 0.066 258.05);
+  --chipaal-primary: oklch(0.5773 0.0999 189.47);
+  --chipaal-primary-foreground: oklch(1 0 0);
+  --chipaal-secondary: oklch(0.955 0.03 175.37);
+  --chipaal-secondary-foreground: oklch(0.2258 0.066 258.05);
+  --chipaal-muted: oklch(0.96 0.006 247.86);
+  --chipaal-muted-foreground: oklch(0.49 0.03 255);
+  --chipaal-accent: oklch(0.96 0.035 29.58);
+  --chipaal-accent-foreground: oklch(0.2258 0.066 258.05);
+  --chipaal-destructive: oklch(0.577 0.245 27.325);
+  --chipaal-destructive-foreground: oklch(1 0 0);
+  --chipaal-border: oklch(0.9288 0.0126 255.51);
+  --chipaal-input: oklch(0.9288 0.0126 255.51);
+  --chipaal-ring: oklch(0.5773 0.0999 189.47);
+
+  /* Shadows */
+  --chipaal-shadow-soft: 0 8px 24px -12px oklch(0.2258 0.066 258.05 / 0.16);
+  --chipaal-shadow-lift: 0 18px 40px -18px oklch(0.2258 0.066 258.05 / 0.24);
+}
+
+/* ============================================================
+   BASE LAYER
+   ============================================================ */
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+}
+
+/* ============================================================
+   UTILITY CLASSES
+   ============================================================ */
+
+@utility card-hover {
+  transition:
+    transform 200ms ease,
+    box-shadow 200ms ease,
+    background-color 200ms ease;
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lift);
+  }
+}
+
+@utility section-pad {
+  padding-block: 4rem;
+  @media (min-width: 768px) {
+    padding-block: 6rem;
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "eyebrow": "Ecosistema Axentra",
+  "title": "Un camino de crecimiento continuo",
+  "description": "CHIPAAL es el primer paso. Después, el acompañamiento sigue con Amauta y Nahual.",
+  "currentBadge": "Estás aquí",
+  "brands": {
+    "chipaal": {
+      "name": "CHIPAAL",
+      "age": "3 a 5 años",
+      "text": "Preparación preescolar guiada por el padre, a través del juego."
+    },
+    "amauta": {
+      "name": "Amauta",
+      "age": "6 a 18 años",
+      "text": "Acompañamiento escolar y aprendizaje personalizado por etapas."
+    },
+    "nahual": {
+      "name": "Nahual",
+      "age": "15 años en adelante",
+      "text": "Habilidades para la vida, vocación y proyección profesional."
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "eyebrow": "Child skills",
+  "title": "Seven skills built through play",
+  "description": "Each activity builds a concrete foundation for school and for life.",
+  "skills": {
+    "language": "Language and communication",
+    "attention": "Attention and concentration",
+    "social": "Turns and social play",
+    "emotional": "Emotional regulation",
+    "motor": "Fine motor skills",
+    "logic": "Logical thinking",
+    "autonomy": "Autonomy and confidence"
+  }
+}

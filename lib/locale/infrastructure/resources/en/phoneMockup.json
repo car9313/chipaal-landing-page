@@ -1,0 +1,24 @@
+{
+  "today": "Today",
+  "date": "May 14",
+  "streak": "6-day streak",
+  "activityLabel": "Today's activity",
+  "duration": "10 min",
+  "activityName": "Sort and count",
+  "focus": "Focus",
+  "weeklyProgress": "Weekly progress",
+  "skills": {
+    "logic": "Logic",
+    "language": "Language",
+    "attention": "Attention"
+  },
+  "days": {
+    "mon": "M",
+    "tue": "T",
+    "wed": "W",
+    "thu": "T",
+    "fri": "F",
+    "sat": "S",
+    "sun": "S"
+  }
+}

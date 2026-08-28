@@ -1,0 +1,27 @@
+{
+  "label": "Propuesta de valor",
+  "title": "No reemplazamos al padre. Le damos el mapa.",
+  "subtitle": "Cinco pilares que sostienen cada actividad de CHIPAAL.",
+  "pillars": {
+    "qualityTime": {
+      "title": "Tiempo de calidad",
+      "text": "Momentos cortos y presentes que caben en la rutina real de tu familia."
+    },
+    "learningThroughPlay": {
+      "title": "Aprendizaje a través del juego",
+      "text": "Cada habilidad se practica jugando, con materiales que ya tienes en casa."
+    },
+    "strengtheningInteraction": {
+      "title": "Interacción que fortalece",
+      "text": "Frases y preguntas listas para guiar el momento y conversar mejor."
+    },
+    "visibleProgress": {
+      "title": "Progreso visible y significativo",
+      "text": "Notas simples y avance semanal para celebrar logros pequeños."
+    },
+    "lessScreenTime": {
+      "title": "Menos dependencia de pantallas",
+      "text": "La app guía al padre; el aprendizaje ocurre fuera de la pantalla."
+    }
+  }
+}

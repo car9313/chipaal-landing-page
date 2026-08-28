@@ -1,0 +1,24 @@
+{
+  "label": "Experiencia del padre",
+  "title": "Un flujo diario de 5 a 15 minutos",
+  "subtitle": "Abres la app, ves la actividad del día y juegas. CHIPAAL te acompaña en cuatro momentos.",
+  "stepLabel": "Paso",
+  "moments": {
+    "whatToSay": {
+      "title": "Qué decir",
+      "text": "Frases y preguntas para guiar el momento sin improvisar."
+    },
+    "whatToObserve": {
+      "title": "Qué observar",
+      "text": "Señales simples para entender cómo avanza tu hijo."
+    },
+    "progressNotes": {
+      "title": "Notas de progreso",
+      "text": "Registra logros y celebra las victorias pequeñas."
+    },
+    "parentResources": {
+      "title": "Recursos para padres",
+      "text": "Consejos prácticos y apoyo para cada etapa."
+    }
+  }
+}

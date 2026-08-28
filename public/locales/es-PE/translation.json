@@ -1,0 +1,418 @@
+{
+  "common": {
+    "startFree": "Empieza gratis con tu hijo →",
+    "startFreeNow": "Empieza gratis ahora →",
+    "startFreeShort": "Empieza gratis",
+    "startNow": "Comenzar Gratis",
+    "noCreditCard": "Sin tarjeta de crédito · Acceso anticipado gratuito",
+    "mascotAlt": "Mascota Amauta - Cóndor Andino",
+    "logoAlt": "Amauta",
+    "toggleMenu": "Abrir o cerrar menú de navegación",
+    "skipToContent": "Saltar al contenido"
+  },
+  "navigation": {
+    "items": {
+      "inicio": "Inicio",
+      "problemas": "El problema",
+      "comoFunciona": "Cómo funciona",
+      "soluciones": "La solución",
+      "encuesta": "Encuesta",
+      "faq": "FAQ"
+    },
+    "selectLanguage": "Seleccionar idioma"
+  },
+  "hero": {
+    "badge": "Preparación preescolar guiada para padres · 3 a 5 años",
+    "titleLine1": "Los padres son la guía.",
+    "titleHighlight": "El juego es el sistema.",
+    "subtitle": "Listos para aprender. Listos para la vida. CHIPAAL te acompaña con actividades cortas y cálidas para jugar con tu hijo y ver cómo crece cada semana.",
+    "cta": "Empieza gratis con tu hijo",
+    "ctaSecondary": "Ver cómo funciona",
+    "note": "Actividades de 5 a 15 minutos · Sin tarjeta de crédito",
+    "heroImageAlt": "Madre y su hijo de cuatro años jugando juntos con bloques de colores en la alfombra",
+    "activityLabel": "Actividad de hoy",
+    "activityName": "Clasifica y cuenta · 10 min"
+  },
+  "problems": {
+    "badge": "El problema",
+    "titleLine1": "Nadie lo dice en voz alta,",
+    "titleLine2": "pero todos lo sienten",
+    "description": "¿Te sientes identificado con alguna de estas situaciones diarias con tus hijos?",
+    "mobile": {
+      "swipeHint": "Desliza para ver cada desafío"
+    },
+    "items": {
+      "deberes": {
+        "label": "Frustración",
+        "title": "\"¿Lo entendió o solo copió las respuestas?\"",
+        "pain": "No siempre sabes si tu hijo avanzó o resolvió los deberes de forma mecánica para terminar rápido.",
+        "consequence": "Las dudas acumuladas reaparecen en los exámenes, cuando ya es tarde para corregirlas."
+      },
+      "ritmo": {
+        "label": "Ritmo propio",
+        "title": "\"En clase van todos al mismo ritmo. Menos él.\"",
+        "pain": "Cada niño tiene su propia velocidad. La educación tradicional no puede esperarlos o dar atención personalizada a todos.",
+        "consequence": "Algunos se aburren esperando y otros se rindan por sentirse rezagados."
+      },
+      "wifi": {
+        "label": "Sin conexión",
+        "title": "\"Las mejores apps dejan de funcionar sin wifi.\"",
+        "pain": "Y justo cuando más las necesitas — en un trayecto, de viaje o en zonas con poca señal — se quedan en blanco.",
+        "consequence": "Un límite innecesario que interrumpe momentos valiosos de concentración o curiosidad."
+      }
+    }
+  },
+  "howItWorks": {
+    "badge": "Sin jerga técnica compleja",
+    "titleLine1": "Tres pasos, una misma idea:",
+    "titleLine2": "que el niño entienda de verdad.",
+    "description": "Una experiencia simple: Amauta detecta, explica y muestra el avance — para que aprender en casa deje de ser una pelea.",
+    "speechBubble1": "\"Cada paso cuenta.",
+    "speechBubble2": "Cada niño importa.\"",
+    "mascotAlt": "Amauta mostrando cómo funciona la app",
+    "steps": {
+      "1": {
+        "label": "Diagnóstico",
+        "title": "Detecta exactamente dónde está",
+        "description": "Una actividad corta y amigable determina el punto de partida real: qué domina, qué le cuesta y por dónde empezar — sin pruebas estresantes.",
+        "pill": "Diagnóstico en minutos"
+      },
+      "2": {
+        "label": "Práctica guiada",
+        "title": "Explica, acompaña y ajusta",
+        "description": "Amauta explica con ejemplos, acompaña cada intento y ajusta la dificultad para que el niño nunca se quede atascado.",
+        "pill": "Adapta en tiempo real"
+      },
+      "3": {
+        "label": "Avance que se ve",
+        "title": "Tú sabes cómo va, sin ser experto",
+        "description": "Retroalimentación inmediata para el niño y un reporte claro para casa: qué mejoró y cómo seguir esta semana.",
+        "pill": "Reporte familiar claro"
+      }
+    }
+  },
+  "solutions": {
+    "badge": "La solución",
+    "titleLine1": "Amauta no es otra app educativa.",
+    "titleLine2": "Es la que necesitabas.",
+    "description": "Todo conectado: lo que el niño practica alimenta el reporte de casa y el panel de la escuela.",
+    "modules": {
+      "diagnostico": {
+        "title": "Diagnóstico adaptativo",
+        "description": "Evalúa habilidades y conocimientos para determinar el punto de partida.",
+        "tag": "Punto de partida en minutos"
+      },
+      "practica": {
+        "title": "Práctica guiada",
+        "description": "Actividades interactivas con ejemplos y apoyo paso a paso.",
+        "tag": "Apoyo paso a paso"
+      },
+      "evaluacion": {
+        "title": "Evaluación inteligente",
+        "description": "Retroalimentación inmediata y ajustes según el progreso del niño.",
+        "tag": "Retroalimentación inmediata"
+      },
+      "reporte": {
+        "title": "Reporte familiar",
+        "description": "Reportes claros con recomendaciones para acompañar en casa.",
+        "tag": "Para acompañar en casa"
+      },
+      "escuela": {
+        "title": "Panel escuela",
+        "description": "Visión global del aula y seguimiento del aprendizaje por estudiante.",
+        "tag": "Seguimiento por estudiante"
+      }
+    },
+    "darkCard": {
+      "badge": "Prueba real",
+      "text": "La práctica diaria construye confianza.",
+      "cta": "Probar demo"
+    },
+    "offlineBadge": "Siempre disponible. Pase lo que pase con el wifi.",
+    "offlineTitle": "La mayoría de apps educativas necesitan conexión para funcionar. Amauta no.",
+    "offlineText": "Una vez instalada en el dispositivo de tu hijo, funciona igual con wifi que sin él — en casa, en el coche, en el pueblo de los abuelos. Cuando vuelve la conexión, todo se sincroniza solo. Sin perder nada, sin que tu hijo tenga que hacer nada.",
+    "offlineQuote": "Porque el aprendizaje no debería depender del wifi."
+  },
+  "survey": {
+    "badge": "Encuesta de Comunidad",
+    "title": "¿Te interesa Amauta?",
+    "description": "Tu opinión es muy valiosa para construir la mejor ruta de aprendizaje integral. Completa esta encuesta rápida y mira lo que opina el resto de familias.",
+    "q1": "1. ¿Qué tanto te entusiasma Amauta para tus niños / alumnos?",
+    "required": "*",
+    "interestOptions": {
+      "high": {
+        "label": "¡Me encanta!",
+        "subtitle": "Lo usaría sin dudar"
+      },
+      "medium": {
+        "label": "Me interesa",
+        "subtitle": "Me gustaría probarlo"
+      },
+      "low": {
+        "label": "Aún no sé",
+        "subtitle": "Tengo ciertas dudas"
+      }
+    },
+    "q2": "2. ¿Qué característica es la que más te atrae?",
+    "features": {
+      "mascot": {
+        "title": "La mascota Amauta",
+        "desc": "Cóndor que guía y reacciona de forma lúdica"
+      },
+      "games": {
+        "title": "Mini Retos interactivos",
+        "desc": "Desafíos lúdicos basados en la cosmovisión andina"
+      },
+      "dashboard": {
+        "title": "Panel de Logros para padres",
+        "desc": "Monitoreo de habilidades mediante medallas reales"
+      },
+      "offline": {
+        "title": "Modo Offline Completo",
+        "desc": "Funciona seguro en viajes sin consumir tus datos"
+      }
+    },
+    "q3": "3. ¿Tienes algún aporte o comentario que deba saber el equipo? (Opcional)",
+    "q3Placeholder": "Escribe aquí tus ideas, inquietudes u observaciones...",
+    "q4": "¿Cómo te llamas? (Opcional)",
+    "q4Placeholder": "Ej. Papá de Sofía",
+    "submit": "Enviar mi Voto",
+    "submitting": "Enviando...",
+    "notifVoteOk": "¡Voto registrado correctamente!",
+    "notifSyncOk": "¡Tu voto se sincronizó correctamente!",
+    "notifPending": "Guardado localmente. Se sincronizará cuando haya conexión.",
+    "validationError": "Por favor selecciona tu nivel de interés y una característica favorita.",
+    "serviceBanner": "Servicio no disponible. No se pueden registrar votos en este momento.",
+    "serviceUnavailable": "El servicio no está disponible. No se pueden registrar votos en este momento.",
+    "offlineBadge": "Offline",
+    "syncing": "Sincronizando...",
+    "waitingService": "Esperando servicio...",
+    "thanksTitle": "¡Tu opinión cuenta, gracias! 🧭🦉",
+    "thanksBody": "Ya contabilizamos tu respuesta. Mira los consolidados de las familias encuestadas.",
+    "statsHeading": "Estadísticas de la Comunidad — {{total}} familias encuestadas",
+    "statsEmpty": "Aún no hay suficientes datos. Los porcentajes aparecerán cuando más personas voten.",
+    "statsErrorTitle": "No pudimos cargar las estadísticas en este momento",
+    "statsErrorBody": "Intenta nuevamente más tarde o recarga la página.",
+    "retry": "Reintentar",
+    "statLove": "¡Me encanta! Definitivamente lo usaría",
+    "statInterest": "Me interesa, deseamos probarlo gratis",
+    "statUnsure": "Aún no estoy seguro, tengo mis dudas",
+    "featureHighlight": "El {{pct}}% destaca {{feature}}",
+    "featureLabels": {
+      "prefMascot": "la compañía de la mascota Amauta",
+      "prefGames": "las mecánicas de juegos andinos interactivos",
+      "prefDashboard": "el panel de logros para padres",
+      "prefOffline": "el modo offline completo"
+    },
+    "featureEmojis": {
+      "prefMascot": "🦉",
+      "prefGames": "🎮",
+      "prefDashboard": "📈",
+      "prefOffline": "🎒"
+    },
+    "closingNote": "¿Te gustó la idea? Asegura su cupo de regalo ingresando los datos en la sección de matrícula que viene a continuación."
+  },
+  "faq": {
+    "badge": "Resuelve tus dudas",
+    "titleLine1": "¿Tienes preguntas?",
+    "titleLine2": "Aquí las respondemos",
+    "description": "Sabemos que probar algo nuevo genera dudas. Estas son las más comunes.",
+    "items": {
+      "edad": {
+        "question": "¿Para qué edad está pensado Amauta?",
+        "answer": "Recomendado para niños de 6 a 12 años (educación primaria). Los contenidos y retos están diseñados para ese rango, adaptándose al ritmo de cada niño."
+      },
+      "reemplazo": {
+        "question": "¿Amauta reemplaza a la escuela o al profesor?",
+        "answer": "No. Amauta es un complemento. Ayuda a reforzar lo aprendido en clase mediante retos divertidos, pero no sustituye la educación formal ni la guía de un docente."
+      },
+      "dispositivos": {
+        "question": "¿En qué dispositivos funciona?",
+        "answer": "En cualquier dispositivo con navegador web: computadoras, tablets y celulares. Además, al instalarse como app (PWA), funciona sin conexión a internet."
+      },
+      "supervision": {
+        "question": "¿Qué pasa si mi hijo lo usa sin supervisión?",
+        "answer": "La app está diseñada para que el niño juegue de forma autónoma. Tú recibes reportes de su progreso sin necesidad de estar al lado. No hay acceso a internet externo ni contenido generado por otros usuarios."
+      },
+      "privacidad": {
+        "question": "¿Mis datos y los de mi hijo están seguros?",
+        "answer": "Sí. No recopilamos, compartimos ni vendemos datos de menores. Todo el progreso se almacena localmente en el dispositivo. Puedes ver los detalles en nuestra Política de Privacidad."
+      },
+      "pago": {
+        "question": "¿Voy a tener que pagar después del acceso anticipado?",
+        "answer": "Durante el acceso anticipado todo es gratuito. Cuando definamos el modelo definitivo, te avisaremos con tiempo y tendrás beneficios por haber estado desde el inicio. No hay cargos sorpresa."
+      }
+    }
+  },
+  "pricing": {
+    "title": "Sin compromisos. Sin tarjeta.",
+    "descriptionPrefix": "Mientras dure el acceso anticipado, todo es ",
+    "highlighted": "completamente gratuito",
+    "descriptionTail": ". Sin fecha de vencimiento oculta. Sin cargos sorpresa. Cuando definamos el modelo definitivo, quienes empezaron antes tendrán beneficios exclusivos.",
+    "badges": {
+      "creditCard": "✅ Sin tarjeta de crédito",
+      "fullAccess": "✅ Acceso completo desde el día 1",
+      "earlyAdopter": "✅ Beneficios de early adopter"
+    },
+    "imageAlt": "Tabla comparativa de planes Amauta"
+  },
+  "cta": {
+    "title": "Tu hijo puede empezar hoy.",
+    "description": "Sin esperas, sin tarjeta de crédito, sin complicaciones. Creas tu cuenta, añades a tu hijo y en dos minutos ya está aprendiendo a su ritmo.",
+    "cta": "Empieza gratis con tu hijo →",
+    "note": "Acceso anticipado abierto · Para niños de 3 a 9 años · Sin compromiso",
+    "imageAlt": "Tabla comparativa de planes Amauta"
+  },
+  "footer": {
+    "description": "Preparación preescolar guiada para padres. Listos para aprender. Listos para la vida.",
+    "groups": {
+      "producto": {
+        "title": "Producto",
+        "links": {
+          "whyChipaal": "Por qué CHIPAAL",
+          "howItWorks": "Cómo funciona",
+          "skills": "Habilidades"
+        }
+      },
+      "ecosystem": {
+        "title": "Ecosistema",
+        "links": {
+          "amauta": "Amauta (6-18)",
+          "nahual": "Nahual (15+)",
+          "axentra": "Axentra Systems"
+        }
+      },
+      "family": {
+        "title": "Familia",
+        "links": {
+          "earlyAccess": "Acceso anticipado",
+          "parentResources": "Recursos para padres",
+          "contact": "Contacto"
+        }
+      }
+    },
+    "copyright": "© {{year}} CHIPAAL · Axentra Systems",
+    "tagline": "Donde la inteligencia se convierte en oportunidad"
+  },
+  "valueProps": {
+    "label": "Propuesta de valor",
+    "title": "No reemplazamos al padre. Le damos el mapa.",
+    "subtitle": "Cinco pilares que sostienen cada actividad de CHIPAAL.",
+    "pillars": {
+      "qualityTime": {
+        "title": "Tiempo de calidad",
+        "text": "Momentos cortos y presentes que caben en la rutina real de tu familia."
+      },
+      "learningThroughPlay": {
+        "title": "Aprendizaje a través del juego",
+        "text": "Cada habilidad se practica jugando, con materiales que ya tienes en casa."
+      },
+      "strengtheningInteraction": {
+        "title": "Interacción que fortalece",
+        "text": "Frases y preguntas listas para guiar el momento y conversar mejor."
+      },
+      "visibleProgress": {
+        "title": "Progreso visible y significativo",
+        "text": "Notas simples y avance semanal para celebrar logros pequeños."
+      },
+      "lessScreenTime": {
+        "title": "Menos dependencia de pantallas",
+        "text": "La app guía al padre; el aprendizaje ocurre fuera de la pantalla."
+      }
+    }
+  },
+  "parentExperience": {
+    "label": "Experiencia del padre",
+    "title": "Un flujo diario de 5 a 15 minutos",
+    "subtitle": "Abres la app, ves la actividad del día y juegas. CHIPAAL te acompaña en cuatro momentos.",
+    "stepLabel": "Paso",
+    "moments": {
+      "whatToSay": {
+        "title": "Qué decir",
+        "text": "Frases y preguntas para guiar el momento sin improvisar."
+      },
+      "whatToObserve": {
+        "title": "Qué observar",
+        "text": "Señales simples para entender cómo avanza tu hijo."
+      },
+      "progressNotes": {
+        "title": "Notas de progreso",
+        "text": "Registra logros y celebra las victorias pequeñas."
+      },
+      "parentResources": {
+        "title": "Recursos para padres",
+        "text": "Consejos prácticos y apoyo para cada etapa."
+      }
+    }
+  },
+  "childSkills": {
+    "eyebrow": "Habilidades del niño",
+    "title": "Siete habilidades que se construyen jugando",
+    "description": "Cada actividad trabaja una base concreta para la escuela y para la vida.",
+    "skills": {
+      "language": "Lenguaje y comunicación",
+      "attention": "Atención y concentración",
+      "social": "Turnos y juego social",
+      "emotional": "Regulación emocional",
+      "motor": "Motricidad fina",
+      "logic": "Pensamiento lógico",
+      "autonomy": "Autonomía y confianza"
+    }
+  },
+  "ecosystem": {
+    "eyebrow": "Ecosistema Axentra",
+    "title": "Un camino de crecimiento continuo",
+    "description": "CHIPAAL es el primer paso. Después, el acompañamiento sigue con Amauta y Nahual.",
+    "currentBadge": "Estás aquí",
+    "brands": {
+      "chipaal": {
+        "name": "CHIPAAL",
+        "age": "3 a 5 años",
+        "text": "Preparación preescolar guiada por el padre, a través del juego."
+      },
+      "amauta": {
+        "name": "Amauta",
+        "age": "6 a 18 años",
+        "text": "Acompañamiento escolar y aprendizaje personalizado por etapas."
+      },
+      "nahual": {
+        "name": "Nahual",
+        "age": "15 años en adelante",
+        "text": "Habilidades para la vida, vocación y proyección profesional."
+      }
+    }
+  },
+  "finalCta": {
+    "titleLine1": "Menos dependencia pasiva de pantallas.",
+    "titleHighlight": "Más interacción humana guiada por amor.",
+    "description": "Empieza hoy con una actividad de 10 minutos y acompaña a tu hijo en su camino hacia el preescolar.",
+    "cta": "Empieza gratis con tu hijo",
+    "ctaSecondary": "Ver una actividad de ejemplo",
+    "badgeCreditCard": "Sin tarjeta de crédito",
+    "badgeEarlyAccess": "Acceso anticipado gratuito"
+  },
+  "phoneMockup": {
+    "today": "Hoy",
+    "date": "Mayo 14",
+    "streak": "Racha 6 días",
+    "activityLabel": "Actividad del día",
+    "duration": "10 min",
+    "activityName": "Clasifica y cuenta",
+    "focus": "Enfoque",
+    "weeklyProgress": "Progreso semanal",
+    "skills": {
+      "logic": "Lógica",
+      "language": "Lenguaje",
+      "attention": "Atención"
+    },
+    "days": {
+      "mon": "L",
+      "tue": "M",
+      "wed": "M",
+      "thu": "J",
+      "fri": "V",
+      "sat": "S",
+      "sun": "D"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "today": "Hoy",
+  "date": "Mayo 14",
+  "streak": "Racha 6 días",
+  "activityLabel": "Actividad del día",
+  "duration": "10 min",
+  "activityName": "Clasifica y cuenta",
+  "focus": "Enfoque",
+  "weeklyProgress": "Progreso semanal",
+  "skills": {
+    "logic": "Lógica",
+    "language": "Lenguaje",
+    "attention": "Atención"
+  },
+  "days": {
+    "mon": "L",
+    "tue": "M",
+    "wed": "M",
+    "thu": "J",
+    "fri": "V",
+    "sat": "S",
+    "sun": "D"
+  }
+}
